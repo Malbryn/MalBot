@@ -1,6 +1,6 @@
 services:
   malbot:
-    image: ghcr.io/malbryn/malbot:1.7.7
+    image: ghcr.io/malbryn/malbot:1.7.8
     container_name: malbot
     restart: unless-stopped
     volumes:
